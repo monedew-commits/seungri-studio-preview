@@ -3,36 +3,136 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="실제 수강생 자료나 개인정보를 포함하지 않는 비공식 화면 예시입니다.">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>승리쌤 스튜디오 | 비공식 화면 예시</title>
+<meta name="description" content="승리쌤 스튜디오의 비공식 화면 재현입니다. 예시 자료만 사용하며 로그인 정보를 받지 않습니다.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>승리쌤 스튜디오 | 비공식 미리보기</title>
 <style>
-:root{color-scheme:light;--ink:#23213b;--muted:#615c72;--pink:#a31d53;--border:#f0dce5;--white:#fff;--soft:#fff2f6;--w:1100px}*{box-sizing:border-box}body{margin:0;background:#fff8fa;color:var(--ink);font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;line-height:1.6}a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid #733cd5;outline-offset:4px;border-radius:4px}header{padding:30px 24px 39px;background:linear-gradient(115deg,#a31d53,#be2d64 62%,#a91d67);color:white;border-radius:0 0 34px 34px}.wrap,main,footer{max-width:var(--w);margin-inline:auto}.top,.cols,.panel h2,.side a{display:flex;align-items:center;justify-content:space-between;gap:16px}.top{font-weight:750}.pill{display:inline-block;padding:4px 10px;border-radius:99px;background:#fff2f6;color:#82163e;font-size:.73rem;font-weight:800;letter-spacing:.01em}.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;font-weight:750;margin:30px 0 6px;color:#fff1f7}h1{font-size:clamp(1.85rem,5vw,3rem);letter-spacing:-.055em;line-height:1.2;margin:0 0 10px}header p:last-child{margin:0;color:#fff1f7}main{padding:28px 20px 0}.notice{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 20px;padding:12px 16px;background:#fff4f8;border:1px solid var(--border);border-radius:14px;color:#67384b;font-size:.89rem}.notice strong{color:#82163e}.cols{display:grid;grid-template-columns:1.55fr 1fr;align-items:start;gap:18px}.panel,.side{background:var(--white);border:1px solid var(--border);border-radius:22px;box-shadow:0 12px 30px #78354d0c}.panel{overflow:hidden}.panel h2{margin:0;padding:17px 20px;border-bottom:1px solid var(--border);font-size:1.13rem}.tag{display:inline-block;color:#781944;background:var(--soft);font-size:.72rem;font-weight:750;padding:3px 9px;border-radius:9px}.panel>p{margin:0;padding:13px 20px;color:var(--muted);font-size:.88rem}details{border-top:1px solid #f4e9ee}summary{cursor:pointer;padding:13px 20px;font-weight:700;color:var(--ink)}summary::marker{color:var(--pink)}summary:hover{background:#fff9fb}details p{margin:0;padding:0 24px 15px 37px;color:var(--muted);font-size:.9rem}.stack{display:grid;gap:15px}.side{padding:15px 18px;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:11px}.ico{width:38px;height:38px;border-radius:11px;background:var(--soft);color:var(--pink);display:grid;place-items:center;align-self:start}.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.side h2{margin:0;font-size:1.04rem}.side p{margin:2px 0 6px;font-size:.86rem;color:var(--muted)}.side a{display:inline-block;color:var(--pink);font-size:.84rem;font-weight:740;text-underline-offset:3px}.origin{display:inline-block;padding:8px 14px;border-radius:11px;background:#861d51;color:#fff;font-weight:760;text-decoration:none;white-space:nowrap}.origin:hover{background:#67163e}footer{color:var(--muted);font-size:.76rem;padding:22px 20px 26px}@media(max-width:680px){header{padding:19px 18px 27px;border-radius:0 0 24px 24px}.top{font-size:.88rem;gap:8px}.eyebrow{margin-top:22px}.cols{grid-template-columns:1fr}.notice{font-size:.81rem}main{padding:19px 14px 0}.origin{font-size:.79rem}}
+:root{color-scheme:light;--pink:#ff4f7b;--light-pink:#ff7ba0;--pink-text:#c12c58;--blush:#fff0f4;--ink:#0f172a;--muted:#64748b;--line:#f1f5f9;--bg:#eef1f6;--shadow:0 0 0 1px #0f172a0d,0 14px 40px #0f172a14;--small-shadow:0 1px 3px #00000019,0 1px 2px -1px #00000019}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}button,a{color:inherit}a{text-decoration:none}button{border:0;font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #7c3aed;outline-offset:3px}svg{display:block;width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.symbols{position:absolute;width:0;height:0;overflow:hidden}.page{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}[hidden]{display:none!important}
+.hero{position:relative;overflow:hidden;border-radius:0 0 28px 28px;color:white;padding:32px 20px;background:linear-gradient(to bottom right,var(--pink),var(--pink),var(--light-pink))}.hero::before,.hero::after,.shortcut::before{position:absolute;content:"";border-radius:50%;pointer-events:none}.hero::before{width:256px;height:256px;right:-64px;top:-112px;background:#ffffff1a}.hero::after{width:192px;height:192px;left:-64px;bottom:-96px;background:#ffffff12}.hero-inner{position:relative;max-width:1024px;margin:auto;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.hero-copy{min-width:0}.eyebrow{display:flex;align-items:center;gap:6px;font-size:12px;line-height:16px;font-weight:700;color:#fff}.preview-label{display:inline-block;white-space:nowrap;font-size:11px;line-height:16px;padding:0 6px;border:1px solid #fff8;border-radius:99px;margin-left:4px;background:#8f23413b;color:#fff}.hero h1{margin-top:6px;font-size:24px;line-height:32px;font-weight:800;letter-spacing:-.025em}.subtitle{margin-top:8px;font-size:14px;line-height:20px;font-weight:500;color:#fff}.official{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:50%;background:#ffffff38;font-size:20px}.official:hover{background:#ffffff65}
+.shell{flex:1;display:flex;align-items:flex-start;padding:24px 20px}.dashboard{margin:0 auto;width:100%;max-width:1024px;display:grid;gap:20px;align-items:start}.panel,.shortcut{min-width:0;border-radius:24px;overflow:hidden;background:#fff;box-shadow:var(--shadow)}.notice-head{height:52px;display:flex;align-items:center;gap:10px;padding:0 20px;background:linear-gradient(to right,var(--pink),var(--light-pink));color:#fff}.notice-head svg{width:20px;height:20px}.notice-head h2{font-size:16px;line-height:24px;font-weight:800;letter-spacing:-.025em}.new-count{margin-left:auto;border-radius:99px;padding:2px 8px;background:#fff;color:var(--pink-text);font-size:12px;line-height:16px;font-weight:800;box-shadow:var(--small-shadow);white-space:nowrap}.total{display:grid;place-items:center;min-width:24px;height:24px;padding:0 6px;border-radius:99px;background:#fff4;font-size:12px;font-weight:700}
+.filters{display:flex;overflow-x:auto;gap:6px;padding:10px 16px;border-bottom:1px solid var(--line);scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.filters button{display:flex;align-items:center;gap:4px;border-radius:99px;background:var(--line);color:#475569;white-space:nowrap;flex:none;padding:6px 12px;font-size:14px;line-height:20px;font-weight:700}.filters button:hover{background:#e2e8f0}.filters button[aria-selected=true]{background:#1e293b;color:#fff}.filters button:focus-visible{outline-offset:-2px}.tab-count{padding:0 5px;border-radius:99px;background:var(--pink);color:#fff;font-size:10px;line-height:16px;font-weight:800}
+.notice-list li+li{border-top:1px solid var(--line)}.notice-list li.fresh{background:#fff5f8}.notice-list summary{list-style:none;display:flex;gap:12px;padding:16px 20px;cursor:pointer;align-items:flex-start;font-weight:700;line-height:24px}.notice-list summary::-webkit-details-marker{display:none}.notice-list summary:hover{background:#fff0f4}.notice-list summary:focus-visible{outline-offset:-3px}.notice-list .dot{width:8px;height:8px;flex:none;border-radius:50%;background:#e2e8f0;margin-top:8px}.notice-list .fresh .dot{background:var(--pink)}.subject{flex:1;min-width:0;overflow-wrap:anywhere}.new-tag{display:inline-block;vertical-align:middle;margin-left:8px;border-radius:99px;background:var(--pink);padding:0 6px;font-size:10px;line-height:16px;color:white;font-weight:800}.chevron{margin-top:4px;color:#94a3b8;transition:transform .2s}.notice-list details[open] .chevron{transform:rotate(180deg)}.article{padding:0 20px 16px 40px;font-size:14px;line-height:1.65;color:#475569}.article a{display:inline-flex;gap:6px;align-items:center;color:var(--pink-text);font-weight:700;margin-top:8px;text-decoration:underline;text-underline-offset:2px}
+.stack{display:grid;gap:20px}.shortcut{position:relative;padding:24px;transition:transform .2s,box-shadow .2s;isolation:isolate}.shortcut:hover,.shortcut:focus-within{transform:translateY(-2px);box-shadow:0 0 0 1px #0f172a0d,0 20px 50px #0f172a24}.shortcut::before{width:160px;height:160px;top:-48px;right:-48px;background:#fff3f7;z-index:-1}.shortcut-icon{display:grid;place-items:center;width:56px;height:56px;background:#ffdae5;color:var(--pink);border-radius:16px;font-size:27px;box-shadow:var(--small-shadow)}.task .shortcut-icon{background:linear-gradient(to bottom right,var(--pink),var(--light-pink));color:#fff}.badge{position:absolute;top:20px;right:20px;min-width:24px;text-align:center;border-radius:99px;padding:2px 6px;background:var(--pink);color:#fff;font-size:12px;line-height:16px;font-weight:700;box-shadow:var(--small-shadow)}.card-heading,.card-body{margin-top:20px}.card-heading h2{font-size:24px;line-height:32px;font-weight:800;letter-spacing:-.025em}.card-heading p{margin-top:4px;color:var(--muted);font-size:14px;line-height:20px;font-weight:500}.snippet{display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;font-weight:600;color:#334155;min-width:0}.snippet .dot{width:6px;height:6px;border-radius:50%;background:var(--pink);flex:none}.snippet-text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.stamp{color:var(--muted);font-size:12px;font-weight:500;white-space:nowrap}.card-footer{display:flex;justify-content:flex-end;margin-top:24px;border-top:1px solid var(--line);padding-top:16px}.card-footer a{display:inline-flex;align-items:center;gap:6px;color:var(--pink-text);font-size:14px;line-height:20px;font-weight:700}.card-footer a::after{position:absolute;inset:0;content:""}.meter{border-radius:16px;background:#fff0f4;padding:14px 16px}.meter-line{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;line-height:20px;font-weight:700}.meter-line strong{color:var(--pink-text)}.track{height:8px;background:#fff;border-radius:99px;margin-top:8px;overflow:hidden}.fill{height:100%;display:block;border-radius:99px;background:linear-gradient(to right,var(--pink),var(--light-pink))}.todo{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;line-height:20px;font-weight:600;color:#334155}.todo svg{color:var(--pink)}.progress{position:relative;z-index:1;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;color:#334155;font-size:14px;font-weight:700}.progress:hover{background:#f1f5f9}.progress span,.helper-link{display:flex;align-items:center;gap:6px}.progress strong{color:var(--pink-text);white-space:nowrap}
+.help{position:fixed;z-index:4;right:20px;bottom:max(20px,env(safe-area-inset-bottom));width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:var(--pink);color:#fff;font-size:25px;box-shadow:0 10px 16px -4px #0003}.help:hover{background:#eb416e}dialog{width:min(440px,calc(100% - 32px));max-height:85vh;margin:auto;border:0;border-radius:24px;padding:24px;color:var(--ink);box-shadow:0 18px 50px #0f172a40}dialog::backdrop{background:#0f172a66}dialog p{margin-top:8px;color:#475569;font-size:14px}dialog h2{font-size:21px}.dialog-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.close{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:var(--line);font-size:20px}.dialog-meter{margin-top:18px}.helper-link{width:fit-content;margin-top:18px;color:var(--pink-text);font-size:14px;font-weight:750}.foot{max-width:1024px;width:100%;margin:0 auto;padding:0 20px 20px;color:var(--muted);font-size:12px}.foot a{color:var(--pink-text);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+@media(min-width:640px){.hero{border-radius:0 0 36px 36px;padding:36px 24px}.hero h1{font-size:30px;line-height:36px}.shell{padding-right:24px;padding-left:24px}.dashboard,.stack{gap:24px}.panel,.shortcut{border-radius:28px}.shortcut{padding:28px}.notice-head{height:56px;padding-inline:24px}.filters{padding-inline:20px}.notice-list summary{padding-inline:24px}.article{padding-inline:44px 24px}.help{right:24px}}
+@media(min-width:768px){.shell{align-items:center;padding-block:40px}.dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}.notice-list{max-height:65vh;overflow-y:auto}.foot{padding-inline:24px}}
+@media(max-width:767px){.notice-list{max-height:420px;overflow-y:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="top"><span>승리쌤 스튜디오 <span class="pill">비공식 예시</span></span><a class="origin" href="https://seungrimarket.vercel.app/student" rel="noreferrer">원본 사이트 열기</a></div>
-<p class="eyebrow">Student dashboard · preview</p>
-<h1>수강생 대시보드</h1>
-<p>공지, 게시판, 과제의 화면 구성을 살펴볼 수 있어요.</p>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="spark" viewBox="0 0 24 24"><path d="M9.4 5.6 12 2l2.6 3.6 4.4 1.2-2.8 3.5.2 4.4-4.4-1.6-4.4 1.6.2-4.4L5 6.8zM4 14v6m-3-3h6m12-1v6m-3-3h6"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-9 9m8-1v6H5V6h6"/></symbol>
+<symbol id="mega" viewBox="0 0 24 24"><path d="m3 11 18-5v12l-18-5zM7 14l2 6h3l-2-5M3 11v2"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 1 1-15.9-4.1A8.5 8.5 0 0 1 21 11.5Z"/><path d="m5.3 16.2-1.8 4.1 4.6-1.4M8 11.5h8m-8 3h5"/></symbol>
+<symbol id="clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="5" rx="1"/><path d="M16 4h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3m0 10 2.5 2.5L16 11"/></symbol>
+<symbol id="circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-3m4 3v-6m4 6V6"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</svg>
+<div class="page">
+<header class="hero"><div class="hero-inner">
+<div class="hero-copy"><p class="eyebrow"><svg aria-hidden="true"><use href="#spark"/></svg>오늘도 반가워요 <span class="preview-label">비공식 미리보기</span></p><h1>안녕하세요, 수강생 님</h1><p class="subtitle">오늘은 어디로 가볼까요? 게시판과 과제가 기다리고 있어요.</p></div>
+<a class="official" href="https://seungrimarket.vercel.app/student" aria-label="원본 사이트 열기" title="원본 사이트 열기" rel="noreferrer"><svg aria-hidden="true"><use href="#external"/></svg></a>
 </div></header>
-<main>
-<div class="notice"><strong>공개용 정적 예시</strong><span>실제 수강생 자료나 개인정보를 담지 않았으며, 이 페이지에서는 로그인 정보를 받지 않습니다.</span></div>
-<div class="cols">
-<section class="panel" aria-labelledby="notices"><h2 id="notices">공지 <span class="tag">예시 3개</span></h2>
-<p>항목을 눌러 펼칠 수 있어요. 아래 내용은 모두 예시입니다.</p>
-<details><summary>강의 일정</summary><p>예시: 다음 수업의 날짜와 준비물을 안내하는 영역입니다.</p></details>
-<details><summary>강의 자료</summary><p>예시: 수업 자료와 참고 링크를 모아 두는 영역입니다.</p></details>
-<details><summary>필독 안내</summary><p>예시: 수강 전에 꼭 알아야 할 변경 사항을 확인하는 영역입니다.</p></details>
-</section>
+<main class="shell"><div class="dashboard">
+<section class="panel" aria-labelledby="notice-heading">
+<div class="notice-head"><svg aria-hidden="true"><use href="#mega"/></svg><h2 id="notice-heading">공지</h2><span class="new-count">새 공지&nbsp; 2</span><span class="total" id="notice-total" aria-label="예시 공지 12개">12</span></div>
+<div class="filters" role="tablist" aria-label="공지 분류">
+<button type="button" role="tab" id="tab-all" data-tag="all" aria-controls="notice-panel" aria-selected="true">전체 <span class="tab-count">2</span></button>
+<button type="button" role="tab" id="tab-schedule" data-tag="schedule" aria-controls="notice-panel" aria-selected="false" tabindex="-1">강의 일정</button>
+<button type="button" role="tab" id="tab-pdf" data-tag="pdf" aria-controls="notice-panel" aria-selected="false" tabindex="-1">강의 pdf</button>
+<button type="button" role="tab" id="tab-follow" data-tag="follow" aria-controls="notice-panel" aria-selected="false" tabindex="-1">사후관리</button>
+<button type="button" role="tab" id="tab-required" data-tag="required" aria-controls="notice-panel" aria-selected="false" tabindex="-1">필독</button>
+</div>
+<div role="tabpanel" id="notice-panel" aria-labelledby="tab-all" tabindex="0"><ul class="notice-list">
+<li data-tag="required" class="fresh"><details><summary><span class="dot"></span><span class="subject">수업 참여 전 미리 확인해 주세요 <span class="new-tag">NEW</span></span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">수업에 참여하기 전에 준비물과 안내사항을 확인하는 예시 공지입니다.</div></details></li>
+<li data-tag="schedule" class="fresh"><details><summary><span class="dot"></span><span class="subject">다음 주차 강의 일정 안내 <span class="new-tag">NEW</span></span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">강의 시작 시간과 수업 일정을 안내하는 예시입니다. 실제 일정은 원본의 공지에서 확인해 주세요.</div></details></li>
+<li data-tag="pdf"><details><summary><span class="dot"></span><span class="subject">강의 자료와 복습용 PDF 안내</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">복습용 자료의 확인 방법을 안내하는 예시입니다. 이 페이지에는 실제 강의 파일이 없습니다.</div></details></li>
+<li data-tag="follow"><details><summary><span class="dot"></span><span class="subject">수강 종료 후 사후관리 안내</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">수강 종료 후 이용할 수 있는 지원 메뉴를 안내하는 예시입니다.</div></details></li>
+<li data-tag="required"><details><summary><span class="dot"></span><span class="subject">과제 제출 전에 꼭 읽어 주세요</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">과제를 제출하기 전에 항목별 안내와 제출 기한을 확인해 주세요.<br><a href="https://seungrimarket.vercel.app/student/tasks" rel="noreferrer">원본 과제 열기 <svg aria-hidden="true"><use href="#external"/></svg></a></div></details></li>
+<li data-tag="schedule"><details><summary><span class="dot"></span><span class="subject">온라인 수업 참여 방법</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">온라인 수업에 참여하는 순서를 안내하는 예시 공지입니다.</div></details></li>
+<li data-tag="pdf"><details><summary><span class="dot"></span><span class="subject">수강생용 체크리스트 안내</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">수업 준비 과정에서 점검할 항목을 모아 두는 영역입니다.</div></details></li>
+<li data-tag="follow"><details><summary><span class="dot"></span><span class="subject">자주 묻는 질문을 모았어요</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">과제와 수업에 관한 자주 묻는 질문을 확인하는 예시입니다.</div></details></li>
+<li data-tag="required"><details><summary><span class="dot"></span><span class="subject">수강생 게시판 이용 안내</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">게시판에서 질문을 남기거나 수강생들과 이야기를 나눌 때 지켜야 할 안내를 보여주는 예시입니다.</div></details></li>
+<li data-tag="schedule"><details><summary><span class="dot"></span><span class="subject">보강 일정 확인 방법</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">보강이 있을 때 날짜와 참여 방법을 안내하는 예시 공지입니다.</div></details></li>
+<li data-tag="pdf"><details><summary><span class="dot"></span><span class="subject">복습할 때 참고할 자료 모음</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">강의별 참고 자료와 학습 링크를 정리하는 예시입니다.</div></details></li>
+<li data-tag="follow"><details><summary><span class="dot"></span><span class="subject">1:1 문의 방법 안내</span><svg class="chevron" aria-hidden="true"><use href="#down"/></svg></summary><div class="article">아래쪽 말풍선 버튼을 눌러 문의 안내를 확인할 수 있어요. 실제 문의는 원본 사이트에서만 할 수 있습니다.</div></details></li>
+</ul></div></section>
 <div class="stack">
-<section class="side" aria-labelledby="board"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4zM8 8h8m-8 4h5"/></svg></span><div><h2 id="board">게시판</h2><p>수강생 게시물은 원본에서 확인할 수 있어요.</p><a href="https://seungrimarket.vercel.app/student/board" rel="noreferrer">원본 게시판 열기</a></div></section>
-<section class="side" aria-labelledby="tasks"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4H5v16h14V4h-3M8 3h8v4H8zM8 13l2 2 5-5"/></svg></span><div><h2 id="tasks">과제</h2><p>과제 안내와 제출 내역은 원본에서 확인할 수 있어요.</p><a href="https://seungrimarket.vercel.app/student/tasks" rel="noreferrer">원본 과제 열기</a></div></section>
+<section class="shortcut board" aria-labelledby="board-heading">
+<div class="shortcut-icon"><svg aria-hidden="true"><use href="#chat"/></svg></div>
+<div class="card-heading"><h2 id="board-heading">게시판</h2><p>수강생들과 이야기 나눠요</p></div>
+<div class="card-body"><ul><li class="snippet"><span class="dot"></span><span class="snippet-text">오늘 배운 내용을 정리해 봤어요!</span><span class="stamp">예시 글</span></li></ul></div>
+<div class="card-footer"><a href="https://seungrimarket.vercel.app/student/board" rel="noreferrer" aria-label="게시판 가기 (원본 사이트)">게시판 가기 <svg aria-hidden="true"><use href="#right"/></svg></a></div>
+</section>
+<section class="shortcut task" aria-labelledby="task-heading">
+<span class="badge" aria-label="예시 미완료 과제 1개">1</span><div class="shortcut-icon"><svg aria-hidden="true"><use href="#clipboard"/></svg></div>
+<div class="card-heading"><h2 id="task-heading">과제</h2><p>12일차 · 학습 일정 예시</p></div>
+<div class="card-body">
+<div class="meter"><div class="meter-line"><span>오늘의 진행률</span><strong>0 / 1 완료</strong></div><div class="track" role="progressbar" aria-label="오늘의 예시 진도" aria-valuenow="0" aria-valuemin="0" aria-valuemax="1"></div></div>
+<ul><li class="todo"><svg aria-hidden="true"><use href="#circle"/></svg>참고 사례 2개 찾아 공통점 정리하기</li></ul>
+<button class="progress" type="button" data-dialog="progress-dialog"><span><svg aria-hidden="true"><use href="#bars"/></svg>내 진도 한눈에 보기</span><span><strong>11/12</strong><svg aria-hidden="true"><use href="#right"/></svg></span></button>
 </div>
+<div class="card-footer"><a href="https://seungrimarket.vercel.app/student/tasks" rel="noreferrer" aria-label="과제 하러 가기 (원본 사이트)">과제 하러 가기 <svg aria-hidden="true"><use href="#right"/></svg></a></div>
+</section>
+</div></div></main>
+<footer class="foot">비공식 미리보기 · 화면의 이름, 공지, 진도는 예시입니다. <a href="https://seungrimarket.vercel.app/student" rel="noreferrer">실제 수강생 페이지 열기</a></footer>
 </div>
-</main>
-<footer>원본과 별개로 만든 비공식 화면 예시입니다. 수강생 자료, 로그인, 데이터베이스는 포함하지 않습니다.</footer>
+<button class="help" type="button" aria-label="1:1 문의" data-dialog="help-dialog"><svg aria-hidden="true"><use href="#chat"/></svg></button>
+<dialog id="progress-dialog" aria-labelledby="progress-heading">
+<div class="dialog-top"><h2 id="progress-heading">내 진도 한눈에 보기</h2><button class="close" type="button" aria-label="닫기"><svg aria-hidden="true"><use href="#x"/></svg></button></div>
+<p>아래는 예시 진도예요. 실제 진행률은 원본 과제 화면에서 확인할 수 있어요.</p>
+<div class="meter dialog-meter"><div class="meter-line"><span>전체 진행률</span><strong>11 / 12 완료</strong></div><div class="track" role="progressbar" aria-label="전체 예시 진도" aria-valuenow="11" aria-valuemin="0" aria-valuemax="12"><span class="fill" style="width:91.67%"></span></div></div>
+<a class="helper-link" href="https://seungrimarket.vercel.app/student/tasks" rel="noreferrer">원본 과제 열기 <svg aria-hidden="true"><use href="#external"/></svg></a>
+</dialog>
+<dialog id="help-dialog" aria-labelledby="help-heading">
+<div class="dialog-top"><h2 id="help-heading">1:1 문의</h2><button class="close" type="button" aria-label="닫기"><svg aria-hidden="true"><use href="#x"/></svg></button></div>
+<p>이 미리보기에서는 문의를 받지 않아요. 원본 사이트에서 오른쪽 아래의 문의 버튼을 눌러 주세요.</p>
+<a class="helper-link" href="https://seungrimarket.vercel.app/student" rel="noreferrer">원본 사이트 열기 <svg aria-hidden="true"><use href="#external"/></svg></a>
+</dialog>
+<script>
+(() => {
+  const tabs = Array.from(document.querySelectorAll('[role=tab]'));
+  const rows = Array.from(document.querySelectorAll('.notice-list > li'));
+  const panel = document.getElementById('notice-panel');
+  const list = document.querySelector('.notice-list');
+  const total = document.getElementById('notice-total');
+  function select(tab, focus) {
+    tabs.forEach(item => {item.setAttribute('aria-selected', String(item === tab)); item.tabIndex = item === tab ? 0 : -1;});
+    panel.setAttribute('aria-labelledby', tab.id);
+    let count = 0;
+    rows.forEach(row => {row.hidden = tab.dataset.tag !== 'all' && row.dataset.tag !== tab.dataset.tag; if (!row.hidden) count++;});
+    list.scrollTop = 0;
+    total.textContent = count;
+    total.setAttribute('aria-label', `예시 공지 ${count}개`);
+    if (focus) tab.focus();
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => select(tab, false));
+    tab.addEventListener('keydown', event => {
+      const keys = {ArrowLeft:(index + tabs.length - 1) % tabs.length, ArrowRight:(index + 1) % tabs.length, Home:0, End:tabs.length - 1};
+      if (!Object.hasOwn(keys, event.key)) return;
+      event.preventDefault();
+      select(tabs[keys[event.key]], true);
+    });
+  });
+  document.querySelectorAll('[data-dialog]').forEach(button => button.addEventListener('click', () => document.getElementById(button.dataset.dialog).showModal()));
+  document.querySelectorAll('dialog').forEach(dialog => {
+    dialog.querySelector('.close').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const {left,top,right,bottom} = dialog.getBoundingClientRect();
+      if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) dialog.close();
+    });
+  });
+})();
+</script>
 </body>
 </html>
